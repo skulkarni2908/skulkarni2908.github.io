@@ -29,7 +29,7 @@ layout: layouts/base.njk
   <div class="focus-card">
     <p class="eyebrow">What I'm working on</p>
     <h2>Making AI part of the plan, not a side pilot</h2>
-    <p>Most transformations now come with an AI promise. I spend my time separating the ideas that change a business case — a date, a risk, a cost, a customer outcome — from the ones that only look good in a demo. I write about what holds up <a href="{{ '/blog/' | url }}">on the blog</a>.</p>
+    <p>Most transformations now come with an AI promise. I spend my time separating the ideas that change a business case — a date, a risk, a cost, a customer outcome — from the ones that only look good in a demo. I write about what holds up <a href="{{ '/technology/' | url }}">under Technology</a>.</p>
   </div>
 </section>
 
@@ -52,8 +52,8 @@ layout: layouts/base.njk
 
 <section class="wrap section">
   <div class="section-head">
-    <h2>Finance & investing</h2>
-    <a href="{{ '/finance/' | url }}">More on finance →</a>
+    <h2>Finance & business</h2>
+    <a href="{{ '/finance-business/' | url }}">More on finance & business →</a>
   </div>
   <p class="lede">Transformation is ultimately a capital-allocation decision. That same lens — business quality, economics, and a margin of safety — shapes how I think about investing.</p>
   {% if site.links.abhedya %}<p><a href="{{ site.links.abhedya }}" rel="noopener" target="_blank">Visit {{ site.abhedya.name }} ↗</a></p>{% endif %}
@@ -66,13 +66,12 @@ layout: layouts/base.njk
 <section class="wrap section">
   <div class="section-head">
     <h2>Latest writing</h2>
-    <a href="{{ '/blog/' | url }}">All posts →</a>
   </div>
   <ul class="post-list">
     {% for post in latest %}
     <li>
       <a class="title" href="{{ post.url | url }}">{{ post.data.title }}</a>{% if post.data.draft %}<span class="badge">Draft</span>{% endif %}
-      <div class="meta">{{ post.date | readableDate }}{% if post.data.category %} · {{ post.data.category }}{% endif %}</div>
+      <div class="meta">{{ post.date | readableDate }}{% if post.data.category %} · {{ (post.data.category | sectionOf(writing)).name }}{% endif %}</div>
       {% if post.data.summary %}<p>{{ post.data.summary }}</p>{% endif %}
     </li>
     {% endfor %}

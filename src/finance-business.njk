@@ -1,11 +1,11 @@
 ---
 layout: layouts/base.njk
-title: Finance & investing
-summary: How Sanket Kulkarni thinks about the money side of business — business cases, deals, due diligence and investing.
-permalink: /finance/
+title: Finance & Business
+summary: How Sanket Kulkarni thinks about business and money — transformation, business cases, deals, due diligence, leadership and investing.
+permalink: /finance-business/
 ---
 <div class="wrap page-head">
-  <p class="eyebrow">Finance</p>
+  <p class="eyebrow">Finance & Business</p>
   <h1>Every transformation is a capital-allocation decision</h1>
   <p class="lede">Behind every technology program is a bet: money and people committed today for a return that arrives later, if at all. Understanding that bet is where business, technology and finance meet.</p>
 </div>
@@ -39,26 +39,9 @@ permalink: /finance/
 </section>
 {% endif %}
 
-{% set fin = collections.posts | writingByCategory(writing) | category("Finance & Investing") %}
 <section class="wrap section">
-  <div class="section-head">
-    <h2>Writing on finance</h2>
-    <a href="{{ '/blog/' | url }}#{{ "Finance & Investing" | slugify }}">All writing →</a>
-  </div>
-  {% if fin %}
-  <ul class="post-list">
-    {% for item in fin.items %}
-    <li>
-      {% if item.internal %}<a class="title" href="{{ item.url | url }}">{{ item.title }}</a>{% if item.draft %}<span class="badge">Draft</span>{% endif %}
-      {% elif item.url %}<a class="title" href="{{ item.url }}" rel="noopener" target="_blank">{{ item.title }} <span aria-hidden="true">↗</span></a>
-      {% else %}<span class="title-plain">{{ item.title }}</span>{% endif %}
-      <div class="meta">{% if item.date %}{{ item.date | readableDate }} · {% endif %}{{ item.where }}</div>
-      {% if item.summary %}<p>{{ item.summary }}</p>{% endif %}
-    </li>
-    {% endfor %}
-  </ul>
-  {% else %}
-  <p class="empty">Posts on business cases, capital allocation and investing are coming soon.</p>
-  {% endif %}
+  <h2>Blog</h2>
+  {% set sectionKey = "finance-business" %}
+  {% include "section-blog.njk" %}
 </section>
 <p class="wrap muted" style="font-size:.85rem;padding-bottom:40px">Nothing on this site is investment advice.</p>

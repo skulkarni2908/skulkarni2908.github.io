@@ -30,22 +30,8 @@ permalink: /fiction-poetry/
 </section>
 {% endif %}
 
-{% set pieces = collections.posts | writingByCategory(writing) | category("Fiction & Poetry") %}
 <section class="wrap section">
   <h2>Poems & short pieces</h2>
-  {% if pieces %}
-  <ul class="post-list">
-    {% for item in pieces.items %}
-    <li>
-      {% if item.internal %}<a class="title" href="{{ item.url | url }}">{{ item.title }}</a>{% if item.draft %}<span class="badge">Draft</span>{% endif %}
-      {% elif item.url %}<a class="title" href="{{ item.url }}" rel="noopener" target="_blank">{{ item.title }} <span aria-hidden="true">↗</span></a>
-      {% else %}<span class="title-plain">{{ item.title }}</span>{% endif %}
-      <div class="meta">{% if item.date %}{{ item.date | readableDate }}{% endif %}</div>
-      {% if item.summary %}<p>{{ item.summary }}</p>{% endif %}
-    </li>
-    {% endfor %}
-  </ul>
-  {% else %}
-  <p class="empty">New poems and short fiction are on the way.</p>
-  {% endif %}
+  {% set sectionKey = "fiction-poetry" %}{% set emptyText = "New poems and short fiction are on the way." %}
+  {% include "section-blog.njk" %}
 </section>

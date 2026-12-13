@@ -1,6 +1,16 @@
 # Writing a blog post
 
-Every post is one Markdown file in `src/posts/`. Add a file and it appears on the Blog page, in its category, with its own page.
+Every post is one Markdown file in `src/posts/`. Its `category` decides which tab it appears on:
+
+| Tab | Categories |
+|---|---|
+| Technology | `AI & Technology`, `Supply Chain` |
+| Finance & Business | `Business Transformation`, `Finance & Investing`, `Leadership` |
+| Fiction & Poetry | `Fiction & Poetry` |
+
+(Change or add categories in `src/_data/writing.json`; each has a `section`.)
+
+Easiest of all: drop your text into `Blog content/<Category>/Inbox` and ask Claude to process it.
 
 ## 1. Create the file
 
@@ -49,12 +59,12 @@ Images: put the picture in `src/assets/img/` and write `![Description of the pic
 
 ## 4. Preview, then publish
 
-- Preview: run `npm start` and open http://localhost:8080/blog/. Drafts show with a "Draft" badge.
+- Preview: run `npm start` and open the tab, e.g. http://localhost:8080/technology/. Drafts show with a "Draft" badge.
 - Publish: remove `draft: true`, then commit and push (see README). The site rebuilds itself in about a minute.
 
 ## Articles published elsewhere
 
-To list a LinkedIn article or magazine piece on the Blog page, add it to `articles` in `src/_data/writing.json`:
+To list a LinkedIn article or magazine piece on its tab, add it to `articles` in `src/_data/writing.json`:
 
 ```json
 { "title": "My LinkedIn article", "where": "LinkedIn", "category": "Leadership",

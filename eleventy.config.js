@@ -54,6 +54,17 @@ export default function (eleventyConfig) {
     return [...groups.values()].filter((g) => g.items.length);
   });
 
+  // Keep only the categories that belong to one tab (technology, finance-business, fiction-poetry).
+  eleventyConfig.addFilter("inSection", (groups = [], writing = {}, key) => {
+    const names = new Set((writing.categories || []).filter((c) => c.section === key).map((c) => c.name));
+    return groups.filter((g) => names.has(g.name));
+  });
+  // The tab (name + url) a category belongs to; defaults to Technology.
+  eleventyConfig.addFilter("sectionOf", (category, writing = {}) => {
+    const cat = (writing.categories || []).find((c) => c.name === category);
+    const sections = writing.sections || [];
+    return sections.find((s) => cat && s.key === cat.section) || sections[0] || { name: "Writing", url: "/" };
+  });
   eleventyConfig.addFilter("category", (groups = [], name) => groups.find((g) => g.name === name));
 
   eleventyConfig.addShortcode("year", () => String(new Date().getFullYear()));

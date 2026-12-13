@@ -234,3 +234,5 @@ a:hover { text-decoration-thickness: 2px; }
 
 .notfound { padding: 96px 0; text-align: center; }
 
+
+.category-title { font-size: 1.35rem; margin-bottom: .2em; }

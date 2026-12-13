@@ -1,29 +1,35 @@
 {
-  "_help": "Categories appear on the Blog page in this order. Add articles you've published elsewhere (LinkedIn, magazines) to 'articles'. Posts on this site pick a category with `category:` in their front matter. Leave url empty and the title shows without a link.",
+  "_help": "Each category belongs to one tab (section): technology, finance-business or fiction-poetry. Posts pick a category with `category:` in their front matter and appear on that tab. Articles published elsewhere go in articles. Leave url empty and the title shows without a link.",
   "categories": [
     {
       "name": "Business Transformation",
-      "description": "What it really takes to change how a large organisation works — stories, mistakes and patterns."
+      "description": "What it really takes to change how a large organisation works — stories, mistakes and patterns.",
+      "section": "finance-business"
     },
     {
       "name": "Finance & Investing",
-      "description": "Business cases, capital allocation, and lessons from looking at companies as an investor."
+      "description": "Business cases, capital allocation, and lessons from looking at companies as an investor.",
+      "section": "finance-business"
     },
     {
       "name": "AI & Technology",
-      "description": "Where AI and new technology genuinely change a business case — and where they don't yet."
+      "description": "Where AI and new technology genuinely change a business case — and where they don't yet.",
+      "section": "technology"
     },
     {
       "name": "Supply Chain",
-      "description": "Planning, logistics and visibility — the operational heart of most transformations."
+      "description": "Planning, logistics and visibility — the operational heart of most transformations.",
+      "section": "technology"
     },
     {
       "name": "Leadership",
-      "description": "Building teams, growing managers, and lessons from over two decades of delivery."
+      "description": "Building teams, growing managers, and lessons from over two decades of delivery.",
+      "section": "finance-business"
     },
     {
       "name": "Fiction & Poetry",
-      "description": "Poems, haiku and short fiction — the other side of the desk."
+      "description": "Poems, haiku and short fiction — the other side of the desk.",
+      "section": "fiction-poetry"
     }
   ],
   "articles": [
@@ -47,6 +53,23 @@
       "category": "Business Transformation",
       "url": "",
       "summary": "A look at how ERP fits the needs and budgets of India's small and mid-sized businesses."
+    }
+  ],
+  "sections": [
+    {
+      "key": "technology",
+      "name": "Technology",
+      "url": "/technology/"
+    },
+    {
+      "key": "finance-business",
+      "name": "Finance & Business",
+      "url": "/finance-business/"
+    },
+    {
+      "key": "fiction-poetry",
+      "name": "Fiction & Poetry",
+      "url": "/fiction-poetry/"
     }
   ]
 }

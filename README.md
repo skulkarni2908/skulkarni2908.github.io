@@ -1,6 +1,6 @@
 # Sanket Kulkarni — personal website
 
-A small static site built with [Eleventy](https://www.11ty.dev/). Pages: Home, About, Projects, Blog, Contact.
+A small static site built with [Eleventy](https://www.11ty.dev/). Pages: Home, About, Case studies, Finance & Business, Technology, Fiction & Poetry, Reading, Contact. Each of the three writing tabs has its own blog.
 
 ## Where things live
 
@@ -9,7 +9,7 @@ A small static site built with [Eleventy](https://www.11ty.dev/). Pages: Home, A
 | Name, headline, email, LinkedIn, Abhedya Capital link | `src/_data/site.json` |
 | Case study cards | `src/_data/projects.json` |
 | Books | `src/_data/books.json` |
-| Blog categories and articles published elsewhere | `src/_data/writing.json` |
+| Blog categories (and which tab each belongs to), articles published elsewhere | `src/_data/writing.json` |
 | "What I'm reading" links | Save new links as .txt files in your Snippets folder, then run `npm run reading` (or edit `src/_data/reading.json`) |
 | Blog posts | `src/posts/*.md` — see **WRITING.md** |
 | Page text | `src/index.njk`, `src/about.njk`, `src/case-studies.njk`, `src/contact.njk` |

@@ -1,45 +1,6 @@
 ---
-layout: layouts/base.njk
-title: Blog
-summary: Notes on SAP S/4HANA, supply chain, AI in enterprise delivery and leadership — organised by topic.
+layout: layouts/redirect.njk
 permalink: /blog/
+redirectTo: /technology/
+eleventyExcludeFromCollections: true
 ---
-{% set groups = collections.posts | writingByCategory(writing) %}
-<div class="wrap page-head">
-  <p class="eyebrow">Blog</p>
-  <h1>Writing & learning</h1>
-  <p class="lede">What I'm learning about SAP, supply chains, AI in delivery and leading teams — plus articles I've published elsewhere, grouped by topic.</p>
-</div>
-
-<section class="wrap section">
-  {% if groups.length %}
-  <nav aria-label="Topics">
-    <ul class="cat-nav">
-      {% for g in groups %}<li><a href="#{{ g.name | slugify }}">{{ g.name }} <span class="muted">({{ g.items.length }})</span></a></li>{% endfor %}
-    </ul>
-  </nav>
-  {% for g in groups %}
-  <section class="category" id="{{ g.name | slugify }}">
-    <h2>{{ g.name }}</h2>
-    {% if g.description %}<p class="muted">{{ g.description }}</p>{% endif %}
-    <ul class="post-list">
-      {% for item in g.items %}
-      <li>
-        {% if item.internal %}
-          <a class="title" href="{{ item.url | url }}">{{ item.title }}</a>{% if item.draft %}<span class="badge">Draft</span>{% endif %}
-        {% elif item.url %}
-          <a class="title" href="{{ item.url }}" rel="noopener" target="_blank">{{ item.title }} <span aria-hidden="true">↗</span></a>
-        {% else %}
-          <span class="title-plain">{{ item.title }}</span>
-        {% endif %}
-        <div class="meta">{% if item.date %}{{ item.date | readableDate }} · {% endif %}{{ item.where }}</div>
-        {% if item.summary %}<p>{{ item.summary }}</p>{% endif %}
-      </li>
-      {% endfor %}
-    </ul>
-  </section>
-  {% endfor %}
-  {% else %}
-  <p class="empty">New posts are on the way. In the meantime, say hello on <a href="{{ site.links.linkedin }}" rel="noopener" target="_blank">LinkedIn</a>.</p>
-  {% endif %}
-</section>

@@ -1,9 +1,10 @@
 ---
 layout: layouts/base.njk
 ---
+{% set sec = category | sectionOf(writing) %}
 <article class="wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="{{ '/blog/' | url }}">Blog</a>{% if category %} · {{ category }}{% endif %}</p>
+    <p class="eyebrow"><a href="{{ sec.url | url }}">{{ sec.name }}</a>{% if category %} · {{ category }}{% endif %}</p>
     <h1>{{ title }}</h1>
     {% if summary %}<p class="lede">{{ summary }}</p>{% endif %}
     <p class="meta">
@@ -16,6 +17,6 @@ layout: layouts/base.njk
   </div>
   <footer class="post-foot">
     <p>Thoughts on this? I'd like to hear them — <a href="{{ '/contact/' | url }}">send me a note</a> or find me on <a href="{{ site.links.linkedin }}" rel="noopener" target="_blank">LinkedIn</a>.</p>
-    <p><a href="{{ '/blog/' | url }}">← All writing</a></p>
+    <p><a href="{{ sec.url | url }}">← More in {{ sec.name }}</a></p>
   </footer>
 </article>
