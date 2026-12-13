@@ -1,0 +1,53 @@
+---
+layout: layouts/base.njk
+title: Contact
+summary: Get in touch with Sanket Kulkarni about SAP programs, speaking, teaching or anything on the blog.
+permalink: /contact/
+scripts: ["/assets/js/contact.js"]
+---
+<div class="wrap page-head">
+  <p class="eyebrow">Contact</p>
+  <h1>Let's talk</h1>
+  <p class="lede">Questions about S/4HANA or supply chain, an idea for a guest lecture, or a reply to something I wrote — I read every message.</p>
+</div>
+
+<section class="wrap section contact-grid">
+  <form class="form" id="contact-form" data-to="{{ site.email }}" novalidate>
+    <div class="field">
+      <label for="name">Your name</label>
+      <input id="name" name="name" autocomplete="name" required>
+      <p class="error" id="name-error" aria-live="polite"></p>
+    </div>
+    <div class="field">
+      <label for="email">Your email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+      <p class="error" id="email-error" aria-live="polite"></p>
+    </div>
+    <div class="field">
+      <label for="subject">Subject</label>
+      <input id="subject" name="subject" required>
+      <p class="error" id="subject-error" aria-live="polite"></p>
+    </div>
+    <div class="field">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required></textarea>
+      <p class="error" id="message-error" aria-live="polite"></p>
+    </div>
+    <div>
+      <button class="btn btn-primary" type="submit">Open in my email app</button>
+    </div>
+    <p class="form-note">This opens your own email app with your message ready to send — nothing is stored on this site.</p>
+    <p class="status" id="form-status" role="status"></p>
+  </form>
+
+  <div>
+    <h2>Other ways to reach me</h2>
+    <p>If the button doesn't open an email app on your device, copy my address and write from any mail service:</p>
+    <div class="copy-row">
+      <code id="email-address">{{ site.email }}</code>
+      <button class="btn btn-ghost" type="button" id="copy-email">Copy</button>
+    </div>
+    <p style="margin-top:24px">I'm also on <a href="{{ site.links.linkedin }}" rel="noopener" target="_blank">LinkedIn</a>.</p>
+    <p class="muted">Based in {{ site.location }}.</p>
+  </div>
+</section>

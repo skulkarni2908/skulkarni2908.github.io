@@ -1,0 +1,8 @@
+node_modules/
+_site/
+.cache/
+# Personal source files kept out of the public repository
+*.pdf
+*.docx
+Designer*.png
+.claude/

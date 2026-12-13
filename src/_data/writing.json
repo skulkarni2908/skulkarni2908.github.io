@@ -1,0 +1,48 @@
+{
+  "_help": "Categories appear on the Blog page in this order. Add articles you've published elsewhere (LinkedIn, magazines) to 'articles'. Posts on this site pick a category with `category:` in their front matter. Leave url empty and the title shows without a link.",
+  "categories": [
+    {
+      "name": "Business Transformation",
+      "description": "What it really takes to change how a large organisation works — stories, mistakes and patterns."
+    },
+    {
+      "name": "Finance & Investing",
+      "description": "Business cases, capital allocation, and lessons from looking at companies as an investor."
+    },
+    {
+      "name": "AI & Technology",
+      "description": "Where AI and new technology genuinely change a business case — and where they don't yet."
+    },
+    {
+      "name": "Supply Chain",
+      "description": "Planning, logistics and visibility — the operational heart of most transformations."
+    },
+    {
+      "name": "Leadership",
+      "description": "Building teams, growing managers, and lessons from over two decades of delivery."
+    }
+  ],
+  "articles": [
+    {
+      "title": "Extend Supply Chain Visibility Using SAP Event Management",
+      "where": "Supply Chain Expert",
+      "category": "Supply Chain",
+      "url": "",
+      "summary": "How SAP EM turns scattered logistics events into a single, actionable view of the supply chain."
+    },
+    {
+      "title": "Supply Chain Visibility Using SAP Transportation Management and SAP Event Management",
+      "where": "Supply Chain Expert",
+      "category": "Supply Chain",
+      "url": "",
+      "summary": "New features in SAP TM 9.1 and how TM and EM combine for end-to-end shipment visibility."
+    },
+    {
+      "title": "Small-scale ERPs in India",
+      "where": "ERP-India paper",
+      "category": "Business Transformation",
+      "url": "",
+      "summary": "A look at how ERP fits the needs and budgets of India's small and mid-sized businesses."
+    }
+  ]
+}

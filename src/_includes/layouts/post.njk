@@ -1,0 +1,21 @@
+---
+layout: layouts/base.njk
+---
+<article class="wrap post">
+  <header class="post-head">
+    <p class="eyebrow"><a href="{{ '/blog/' | url }}">Blog</a>{% if category %} · {{ category }}{% endif %}</p>
+    <h1>{{ title }}</h1>
+    {% if summary %}<p class="lede">{{ summary }}</p>{% endif %}
+    <p class="meta">
+      <time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time> · {{ content | readingTime }}
+      {% if draft %}<span class="badge">Draft — not published</span>{% endif %}
+    </p>
+  </header>
+  <div class="prose">
+    {{ content | safe }}
+  </div>
+  <footer class="post-foot">
+    <p>Thoughts on this? I'd like to hear them — <a href="{{ '/contact/' | url }}">send me a note</a> or find me on <a href="{{ site.links.linkedin }}" rel="noopener" target="_blank">LinkedIn</a>.</p>
+    <p><a href="{{ '/blog/' | url }}">← All writing</a></p>
+  </footer>
+</article>

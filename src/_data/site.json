@@ -1,0 +1,17 @@
+{
+  "name": "Sanket Kulkarni",
+  "headline": "Where business meets technology",
+  "description": "Sanket Kulkarni works at the intersection of business and technology — leading large business transformations, writing, teaching and investing.",
+  "location": "Pune, India",
+  "url": "https://skulkarni2908.github.io",
+  "email": "skulkarni2908@gmail.com",
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/sanket-kulkarni-050b4416/",
+    "abhedya": "https://abhedyacapital.com/"
+  },
+  "abhedya": {
+    "name": "Abhedya Capital",
+    "blurb": "a private investment house built on contrarian, value-focused conviction",
+    "role": ""
+  }
+}

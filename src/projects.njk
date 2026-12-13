@@ -1,0 +1,46 @@
+---
+layout: layouts/base.njk
+title: Stories
+summary: Business transformation stories from over two decades — logistics, life sciences, semiconductors, consumer goods and more.
+permalink: /projects/
+---
+<div class="wrap page-head">
+  <p class="eyebrow">Projects</p>
+  <h1>Transformation stories</h1>
+  <p class="lede">The business problems behind the programs I've led — what needed to change, and what it took. Technology was always part of the answer, never the whole of it.</p>
+</div>
+
+<section class="wrap section">
+  <div class="cards">
+    {% for p in projects %}
+    <article class="card">
+      <p class="meta">{{ p.org }} · {{ p.years }}</p>
+      <h3>{{ p.title }}</h3>
+      <p class="meta">{{ p.role }}</p>
+      <p>{{ p.summary }}</p>
+      {% if p.tags %}<ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+      {% if p.link %}<a class="card-link" href="{{ p.link.url }}" rel="noopener" target="_blank">{{ p.link.label }} →</a>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2>Books & publications</h2>
+  <ul class="post-list">
+    {% for b in books %}
+    <li>
+      <a class="title" href="{{ b.links[0].url }}" rel="noopener" target="_blank">{{ b.title }}</a>
+      <div class="meta">Book · {{ b.publisher }}{% if b.year %}, {{ b.year }}{% endif %}</div>
+      {% if b.subtitle %}<p>{{ b.subtitle }}</p>{% endif %}
+    </li>
+    {% endfor %}
+    {% for a in writing.articles %}
+    <li>
+      {% if a.url %}<a class="title" href="{{ a.url }}" rel="noopener" target="_blank">{{ a.title }}</a>{% else %}<span class="title-plain">{{ a.title }}</span>{% endif %}
+      <div class="meta">{{ a.where }}</div>
+      {% if a.summary %}<p>{{ a.summary }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>

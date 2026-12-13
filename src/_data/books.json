@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Implementing SAP S/4HANA",
+    "subtitle": "A Framework for Planning and Executing SAP S/4HANA Projects",
+    "publisher": "Apress",
+    "year": 2019,
+    "summary": "A practical guide for line managers and consultants: building the business case, choosing an implementation approach, and running data conversion, testing, change management and governance through to go-live.",
+    "links": [
+      {
+        "label": "Amazon India",
+        "url": "https://www.amazon.in/dp/1484245199"
+      },
+      {
+        "label": "Amazon US",
+        "url": "https://www.amazon.com/dp/1484245199"
+      },
+      {
+        "label": "Springer / Apress",
+        "url": "https://link.springer.com/book/10.1007/978-1-4842-4520-0"
+      }
+    ]
+  },
+  {
+    "title": "Lost & Found",
+    "subtitle": "A Collection of Short Haikus",
+    "publisher": "Kindle edition",
+    "year": "",
+    "summary": "A small collection of haiku — moments noticed, lost and found again.",
+    "links": [
+      {
+        "label": "Amazon India",
+        "url": "https://www.amazon.in/dp/B086SSNG66"
+      }
+    ]
+  }
+]

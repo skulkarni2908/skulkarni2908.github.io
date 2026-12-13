@@ -1,0 +1,64 @@
+---
+layout: layouts/base.njk
+title: Finance & investing
+summary: How Sanket Kulkarni thinks about the money side of business — business cases, deals, due diligence and investing.
+permalink: /finance/
+---
+<div class="wrap page-head">
+  <p class="eyebrow">Finance</p>
+  <h1>Every transformation is a capital-allocation decision</h1>
+  <p class="lede">Behind every technology program is a bet: money and people committed today for a return that arrives later, if at all. Understanding that bet is where business, technology and finance meet.</p>
+</div>
+
+<section class="wrap section">
+  <h2>Finance in my day job</h2>
+  <div class="cards">
+    <article class="card">
+      <h3>Business cases & roadmaps</h3>
+      <p>Turning business objectives into funded plans — including a ~$300M, five-year technology roadmap for a leading pharma distributor, and accountability for a ~€500M+ portfolio today.</p>
+    </article>
+    <article class="card">
+      <h3>Deals & commercial structuring</h3>
+      <p>Working with commercial and legal teams on financial models, pricing, margins and contract structure for large, multi-year programs.</p>
+    </article>
+    <article class="card">
+      <h3>M&A due diligence</h3>
+      <p>Assessing what a buyer is really acquiring — the systems, the risks, and the true cost of integration — on European acquisitions and captive M&A deals.</p>
+    </article>
+  </div>
+</section>
+
+{% if site.links.abhedya %}
+<section class="wrap section">
+  <div class="focus-card">
+    <p class="eyebrow">Investing</p>
+    <h2>{{ site.abhedya.name }}</h2>
+    <p>{{ site.abhedya.name }} is {{ site.abhedya.blurb }}{% if site.abhedya.role %} — I'm its {{ site.abhedya.role }}{% endif %}. Its approach looks for gaps between market consensus and a business's underlying economics: business quality first, a margin of safety, a differentiated view, and the patience to let time do the work.</p>
+    <p><a href="{{ site.links.abhedya }}" rel="noopener" target="_blank">Visit {{ site.abhedya.name }} ↗</a></p>
+  </div>
+</section>
+{% endif %}
+
+{% set fin = collections.posts | writingByCategory(writing) | category("Finance & Investing") %}
+<section class="wrap section">
+  <div class="section-head">
+    <h2>Writing on finance</h2>
+    <a href="{{ '/blog/' | url }}#{{ "Finance & Investing" | slugify }}">All writing →</a>
+  </div>
+  {% if fin %}
+  <ul class="post-list">
+    {% for item in fin.items %}
+    <li>
+      {% if item.internal %}<a class="title" href="{{ item.url | url }}">{{ item.title }}</a>{% if item.draft %}<span class="badge">Draft</span>{% endif %}
+      {% elif item.url %}<a class="title" href="{{ item.url }}" rel="noopener" target="_blank">{{ item.title }} <span aria-hidden="true">↗</span></a>
+      {% else %}<span class="title-plain">{{ item.title }}</span>{% endif %}
+      <div class="meta">{% if item.date %}{{ item.date | readableDate }} · {% endif %}{{ item.where }}</div>
+      {% if item.summary %}<p>{{ item.summary }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">Posts on business cases, capital allocation and investing are coming soon.</p>
+  {% endif %}
+</section>
+<p class="wrap muted" style="font-size:.85rem;padding-bottom:40px">Nothing on this site is investment advice.</p>

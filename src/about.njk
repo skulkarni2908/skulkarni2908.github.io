@@ -1,0 +1,81 @@
+---
+layout: layouts/base.njk
+title: About
+summary: Over two decades at the intersection of business and technology — leading transformations across industries and continents, investing, writing and teaching.
+permalink: /about/
+---
+<div class="wrap page-head">
+  <p class="eyebrow">About</p>
+  <h1>Hello, I'm Sanket.</h1>
+</div>
+
+<div class="wrap section about-grid">
+  <div>
+    <div class="prose">
+      <p class="lede">I work at the intersection of business and technology — helping large organisations turn a business ambition into a program that is staffed, funded and actually lives in production.</p>
+      <p>My career started on a factory-floor kind of problem: in 2000 I helped four plants of an instrumentation company run procurement, inventory and planning on one system. Since then I have worked on how companies plan demand, commit orders to customers, move freight around the world, trace medicines through a supply chain, and decide which technology investments are worth making at all. The industries changed — consumer goods, energy, semiconductors, chemicals, logistics, life sciences — but the core question stayed the same: what has to change in the business, and what will it take to get there?</p>
+      <p>For nearly a decade I worked embedded inside clients' own global teams — at Nestlé in Amsterdam, Applied Materials in Santa Clara and DHL in Bonn — as part of their internal organisation rather than an outside vendor. That shaped how I think: a strategy only counts once people own it and it runs every day.</p>
+      <p>Today, as a Senior Director at Capgemini, I lead a solutioning organisation across Southern & Central Europe, accountable for a ~€500M+ portfolio. I shape transformation strategy with client leadership, and I spend a lot of my time growing managers into leaders who own outcomes on their own.</p>
+      <p>My current focus is where AI genuinely changes a business case. Beyond client work I invest, write, and teach operations and ERP as a visiting professor to postgraduate MBA students.</p>
+    </div>
+
+    <h2 style="margin-top:48px">Career</h2>
+    <ol class="timeline">
+      <li><span class="when">2023 – today</span><br><strong>Senior Director, Capgemini</strong><p>Leading transformation strategy and solutioning across Southern & Central Europe; a team of 20+ solution leaders; bringing AI into how programs are delivered.</p></li>
+      <li><span class="when">2021 – 2023</span><br><strong>Program Director, LTIMindtree</strong><p>Built a Blockchain Centre of Excellence, delivered pharma traceability, and led M&A technology due diligence in Europe.</p></li>
+      <li><span class="when">2015 – 2021</span><br><strong>Solution Architecture Senior Manager, Accenture</strong><p>Shaped multi-year technology roadmaps and operating models for consumer goods and life sciences companies.</p></li>
+      <li><span class="when">2006 – 2015</span><br><strong>Managing Consultant, IBM</strong><p>Embedded in global teams at DHL, Applied Materials, Rohm & Haas and Nestlé — planning, order promising and logistics visibility.</p></li>
+      <li><span class="when">2003 – 2006</span><br><strong>Solution Architect, Triniti</strong><p>Built a certified product connecting semiconductor factories to enterprise systems; integration work for Renesas in Tokyo.</p></li>
+      <li><span class="when">2001 – 2003</span><br><strong>Consultant, Siemens Information Systems</strong><p>Early B2B commerce in India and e-procurement across Siemens companies in Munich.</p></li>
+      <li><span class="when">2000 – 2001</span><br><strong>Consultant, Satyam Computer Services</strong><p>A greenfield ERP rollout across four plants — where it all started.</p></li>
+    </ol>
+
+    <h2 style="margin-top:48px" id="books">Books</h2>
+    <div class="books">
+      {% for b in books %}
+      <article class="book">
+        <div class="book-cover" aria-hidden="true"><span>{{ b.title }}</span><small>{{ b.publisher }}</small></div>
+        <div>
+          <h3>{{ b.title }}</h3>
+          <p class="muted">{% if b.subtitle %}{{ b.subtitle }} · {% endif %}{{ b.publisher }}{% if b.year %}, {{ b.year }}{% endif %}</p>
+          {% if b.summary %}<p>{{ b.summary }}</p>{% endif %}
+          <p>{% for l in b.links %}<a href="{{ l.url }}" rel="noopener" target="_blank">{{ l.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+
+  <aside>
+    <img src="{{ '/assets/img/headshot-480.jpg' | url }}" width="480" height="720" alt="Portrait of Sanket Kulkarni" loading="lazy">
+    <div class="side-block">
+      <h3>Education</h3>
+      <ul>
+        <li>PG Diploma, Industrial Engineering — NITIE (now IIM Mumbai)</li>
+        <li>B.E. Mechanical Engineering — Government College of Engineering, Karad</li>
+        <li>APICS CPIM</li>
+      </ul>
+    </div>
+    <div class="side-block">
+      <h3>Teaching</h3>
+      <ul><li>Visiting professor, operations & ERP — postgraduate MBA programs</li></ul>
+    </div>
+    <div class="side-block">
+      <h3>Languages</h3>
+      <ul><li>English · Hindi · Japanese</li></ul>
+    </div>
+    <div class="side-block">
+      <h3>Away from work</h3>
+      <ul><li>Runner — Guinness World Record holder (Satara Hill Half Marathon) and Satara Hill Ultra Half Marathon finisher</li></ul>
+    </div>
+    <div class="side-block">
+      <h3>Elsewhere</h3>
+      <ul>
+        <li><a href="{{ site.links.linkedin }}" rel="me noopener" target="_blank">LinkedIn</a></li>
+        {% if site.links.abhedya %}<li><a href="{{ site.links.abhedya }}" rel="noopener" target="_blank">{{ site.abhedya.name }}</a>{% if site.abhedya.role %} ({{ site.abhedya.role }}){% endif %}</li>{% endif %}
+        <li><a href="{{ '/finance/' | url }}">Finance & investing</a></li>
+        <li><a href="{{ '/contact/' | url }}">Get in touch</a></li>
+      </ul>
+    </div>
+  </aside>
+</div>

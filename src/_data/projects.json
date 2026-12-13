@@ -1,0 +1,94 @@
+[
+  {
+    "title": "Making AI part of the business case",
+    "org": "Capgemini",
+    "years": "2023 – today",
+    "role": "Senior Director",
+    "summary": "Large transformations now arrive with an AI promise attached. My work is to decide where AI genuinely shortens a program or lowers its risk — in design, build, testing and data migration — and which business-AI ideas deserve real budget and a place in the roadmap.",
+    "tags": ["AI", "Transformation strategy", "Europe"],
+    "featured": true
+  },
+  {
+    "title": "Tracing medicines from factory to pharmacy",
+    "org": "LTIMindtree",
+    "years": "2021 – 2023",
+    "role": "Program Director & product owner",
+    "summary": "Counterfeit and diverted medicines are a real patient-safety risk. As product owner, I ran a consortium of partners to deliver end-to-end pharmaceutical traceability on blockchain, connected to the companies' existing systems — and built the Centre of Excellence that made it repeatable.",
+    "tags": ["Life sciences", "Blockchain", "Consortium"],
+    "featured": true
+  },
+  {
+    "title": "A five-year technology roadmap for a pharma distributor",
+    "org": "Accenture",
+    "years": "2015 – 2021",
+    "role": "Solution Architecture Senior Manager",
+    "summary": "Helped a leading pharma distributor decide what to modernise, in what order, and what it would cost — a ~$300M, five-year roadmap — alongside multi-country rollouts for a consumer goods company.",
+    "tags": ["Strategy", "Life sciences", "Consumer goods"]
+  },
+  {
+    "title": "Technology due diligence for acquisitions",
+    "org": "LTIMindtree",
+    "years": "2021 – 2023",
+    "role": "Program Director",
+    "summary": "Led end-to-end due diligence on a European acquisition spanning multiple enterprise applications — what the buyer was really getting, what it would take to integrate, and where the risks sat.",
+    "tags": ["M&A", "Finance", "Europe"]
+  },
+  {
+    "title": "Showing a global logistics leader where every shipment is",
+    "org": "IBM · Bonn, Germany",
+    "years": "2012 – 2015",
+    "role": "Solution lead, order-to-cash",
+    "summary": "DHL rebuilt its freight-forwarding platform as one global template. I led the order-to-cash and shipment-visibility design — events, container tracking, settlements triggered by what actually happened — and worked with the software maker's own developers to close gaps in the product.",
+    "tags": ["Logistics", "Visibility", "Global template"],
+    "featured": true
+  },
+  {
+    "title": "Promising customers dates a semiconductor business could keep",
+    "org": "IBM · Santa Clara, USA",
+    "years": "2009 – 2012",
+    "role": "Onsite lead",
+    "summary": "For Applied Materials' after-market and solar businesses, I led the order-promising and track-and-trace solutions across global sites, including a multi-level order-commit process. The client recognised the work with its Leader's Choice award.",
+    "tags": ["Semiconductor", "Customer service", "Planning"]
+  },
+  {
+    "title": "Bringing a global planning model to Korea",
+    "org": "IBM · Marlborough, USA",
+    "years": "2008 – 2009",
+    "role": "Lead",
+    "summary": "Rolled out Rohm & Haas's global supply-planning template to its Korean joint venture — adapting it to local operations and working culture without breaking the global standard.",
+    "tags": ["Chemicals", "Rollout", "Change"]
+  },
+  {
+    "title": "Balancing local needs inside a global food company",
+    "org": "IBM · Amsterdam, Netherlands",
+    "years": "2006 – 2008",
+    "role": "Lead, supply chain systems",
+    "summary": "Inside Nestlé's global template organisation, I ran supply-chain planning for the Netherlands — KPI monitoring, business continuity and the constant negotiation between what one country needs and what the global model allows.",
+    "tags": ["Consumer goods", "Planning", "Governance"]
+  },
+  {
+    "title": "Connecting the factory floor to the boardroom's systems",
+    "org": "Triniti · Hyderabad & Tokyo",
+    "years": "2003 – 2006",
+    "role": "Solution Architect",
+    "summary": "Designed a certified product that linked semiconductor factory systems to enterprise planning — filling a gap the big software vendors had left — and an integration architecture for Renesas in Tokyo across many legacy systems.",
+    "tags": ["Product", "Semiconductor", "Japan"]
+  },
+  {
+    "title": "One of India's first business-to-business trading links",
+    "org": "Siemens Information Systems",
+    "years": "2001 – 2003",
+    "role": "Consultant",
+    "summary": "Connected Bharat Petroleum and Sudarshan Chemicals to Asian Paints so that a purchase order on one side automatically became a sales order on the other — early B2B commerce in India.",
+    "tags": ["B2B", "Energy", "Chemicals"]
+  },
+  {
+    "title": "Implementing SAP S/4HANA — the book",
+    "org": "Apress",
+    "years": "2019",
+    "role": "Author",
+    "summary": "Everything I learned about planning and running large ERP transformations, written for the people who have to deliver them: business case, approach, data, testing, change and governance.",
+    "tags": ["Book", "Transformation"],
+    "link": { "label": "See the book", "url": "https://www.amazon.in/dp/1484245199" }
+  }
+]

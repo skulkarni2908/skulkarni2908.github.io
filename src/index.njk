@@ -1,0 +1,79 @@
+---
+layout: layouts/base.njk
+---
+<section class="wrap hero">
+  <div>
+    <p class="eyebrow">{{ site.headline }}</p>
+    <h1>I work at the intersection of <em>business</em> and <em>technology</em>.</h1>
+    <p class="lede">For over two decades I've helped large organisations change how they plan, buy, make, move and sell — turning business ambition into programs that are staffed, funded and live. Here I share the stories, and what I'm learning about transformation, AI and finance along the way.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="{{ '/projects/' | url }}">Read the stories</a>
+      <a class="btn btn-ghost" href="{{ '/about/' | url }}">More about me</a>
+    </div>
+  </div>
+  <div class="portrait">
+    <img src="{{ '/assets/img/headshot-800.jpg' | url }}" srcset="{{ '/assets/img/headshot-480.jpg' | url }} 480w, {{ '/assets/img/headshot-800.jpg' | url }} 800w" sizes="(min-width: 820px) 380px, 90vw" width="800" height="1200" alt="Portrait of Sanket Kulkarni" fetchpriority="high">
+  </div>
+</section>
+
+<section class="wrap section">
+  <ul class="facts">
+    <li><strong>25+ years</strong><span>leading business transformation across Asia, Europe and the US</span></li>
+    <li><strong>~€500M+</strong><span>transformation portfolio I'm accountable for today</span></li>
+    <li><strong>6 industries</strong><span>consumer goods, energy, semiconductors, chemicals, logistics, life sciences</span></li>
+    <li><strong>Author & teacher</strong><span>books, articles, and MBA teaching on operations and ERP</span></li>
+  </ul>
+</section>
+
+<section class="wrap section">
+  <div class="focus-card">
+    <p class="eyebrow">What I'm working on</p>
+    <h2>Making AI part of the plan, not a side pilot</h2>
+    <p>Most transformations now come with an AI promise. I spend my time separating the ideas that change a business case — a date, a risk, a cost, a customer outcome — from the ones that only look good in a demo. I write about what holds up <a href="{{ '/blog/' | url }}">on the blog</a>.</p>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="section-head">
+    <h2>Transformation stories</h2>
+    <a href="{{ '/projects/' | url }}">All stories →</a>
+  </div>
+  <div class="cards">
+    {% for p in projects | featured %}
+    <article class="card">
+      <p class="meta">{{ p.org }} · {{ p.years }}</p>
+      <h3>{{ p.title }}</h3>
+      <p>{{ p.summary }}</p>
+      {% if p.link %}<a class="card-link" href="{{ p.link.url }}" rel="noopener" target="_blank">{{ p.link.label }} →</a>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="section-head">
+    <h2>Finance & investing</h2>
+    <a href="{{ '/finance/' | url }}">More on finance →</a>
+  </div>
+  <p class="lede">Transformation is ultimately a capital-allocation decision. That same lens — business quality, economics, and a margin of safety — shapes how I think about investing.</p>
+  {% if site.links.abhedya %}<p><a href="{{ site.links.abhedya }}" rel="noopener" target="_blank">Visit {{ site.abhedya.name }} ↗</a></p>{% endif %}
+</section>
+
+{% set latest = collections.posts | limit(3) %}
+{% if latest.length %}
+<section class="wrap section">
+  <div class="section-head">
+    <h2>Latest writing</h2>
+    <a href="{{ '/blog/' | url }}">All posts →</a>
+  </div>
+  <ul class="post-list">
+    {% for post in latest %}
+    <li>
+      <a class="title" href="{{ post.url | url }}">{{ post.data.title }}</a>{% if post.data.draft %}<span class="badge">Draft</span>{% endif %}
+      <div class="meta">{{ post.date | readableDate }}{% if post.data.category %} · {{ post.data.category }}{% endif %}</div>
+      {% if post.data.summary %}<p>{{ post.data.summary }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
