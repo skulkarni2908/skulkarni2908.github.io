@@ -33,5 +33,19 @@
       }
     ],
     "kind": "poetry"
+  },
+  {
+    "title": "How to Live Every Day",
+    "subtitle": "",
+    "publisher": "Kindle edition",
+    "year": "",
+    "summary": "",
+    "links": [
+      {
+        "label": "Amazon India",
+        "url": "https://www.amazon.in/dp/B0776HJZVX"
+      }
+    ],
+    "kind": "writing"
   }
 ]

@@ -4,7 +4,7 @@ layout: layouts/base.njk
 {% set sec = category | sectionOf(writing) %}
 <article class="wrap post">
   <header class="post-head">
-    <p class="eyebrow"><a href="{{ sec.url | url }}">{{ sec.name }}</a>{% if category %} · {{ category }}{% endif %}</p>
+    <p class="eyebrow"><a href="{{ sec.url | url }}">{{ sec.name }}</a>{% if category and category != sec.name %} · {{ category }}{% endif %}</p>
     <h1>{{ title }}</h1>
     {% if summary %}<p class="lede">{{ summary }}</p>{% endif %}
     <p class="meta">

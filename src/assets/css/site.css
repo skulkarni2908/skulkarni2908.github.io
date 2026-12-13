@@ -236,3 +236,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 
 .category-title { font-size: 1.35rem; margin-bottom: .2em; }
+
+/* Poems keep their line breaks */
+.prose .poem { white-space: pre-line; font-family: var(--serif); font-size: 1.2rem; line-height: 1.6; color: var(--ink); }
+.prose .poem-break { border: 0; width: 48px; margin: 28px 0; border-top: 1px solid var(--line, currentColor); opacity: .4; }
