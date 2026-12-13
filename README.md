@@ -10,8 +10,7 @@ A small static site built with [Eleventy](https://www.11ty.dev/). Pages: Home, A
 | Case study cards | `src/_data/projects.json` |
 | Books | `src/_data/books.json` |
 | Blog categories (and which tab each belongs to), articles published elsewhere | `src/_data/writing.json` |
-| "What I'm reading" links | Shared with Abhedya Capital. Save new links as .txt files in your Snippets folder, then run `npm run abhedya`. Sort them into themes in `Abhedya Capital/Site/redesign/content/reading.json`. Links only for this site go in `src/_data/reading.json`. |
-| Abhedya Capital articles on the Finance & Business tab | Edit `Abhedya Capital/Site/redesign/content/articles.json` (`"published": true`), then run `npm run abhedya` |
+| "What I'm reading" links | Save new links as .txt files in your Snippets folder, then run `npm run reading` (or edit `src/_data/reading.json`) |
 | Blog posts | `src/posts/*.md` — see **WRITING.md** |
 | Page text | `src/index.njk`, `src/about.njk`, `src/case-studies.njk`, `src/contact.njk` |
 | Colours and fonts | top of `src/assets/css/site.css` |

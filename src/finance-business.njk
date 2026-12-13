@@ -39,24 +39,6 @@ permalink: /finance-business/
 </section>
 {% endif %}
 
-{% if abhedya.articles and abhedya.articles.length %}
-<section class="wrap section" id="abhedya-articles">
-  <div class="section-head">
-    <h2>Articles from {{ site.abhedya.name }}</h2>
-    {% if site.links.abhedya %}<a href="{{ site.links.abhedya }}articles.html" rel="noopener" target="_blank">All articles ↗</a>{% endif %}
-  </div>
-  <ul class="post-list">
-    {% for a in abhedya.articles %}
-    <li>
-      <a class="title" href="{{ a.url }}" rel="noopener" target="_blank">{{ a.title }} <span aria-hidden="true">↗</span></a>
-      <div class="meta">{% if a.date %}{{ a.date | date }} · {% endif %}{{ a.category }} · {{ site.abhedya.name }}</div>
-      {% if a.summary %}<p>{{ a.summary }}</p>{% endif %}
-    </li>
-    {% endfor %}
-  </ul>
-</section>
-{% endif %}
-
 <section class="wrap section">
   <h2>Blog</h2>
   {% set sectionKey = "finance-business" %}

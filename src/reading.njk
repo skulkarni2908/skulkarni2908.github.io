@@ -7,9 +7,9 @@ permalink: /reading/
 <div class="wrap page-head">
   <p class="eyebrow">Reading</p>
   <h1>What I'm reading</h1>
-  <p class="lede">Articles on business, markets, investing and technology that caught my attention — newest first. This list is shared with {% if site.links.abhedya %}<a href="{{ site.links.abhedya }}reading.html" rel="noopener" target="_blank">{{ site.abhedya.name }}'s Reading page</a>{% else %}{{ site.abhedya.name }}{% endif %}. Some links may need a subscription; items without a link are print clippings.</p>
+  <p class="lede">Articles on business, markets, investing and technology that caught my attention — newest first. Some links may need a subscription.</p>
 </div>
 <section class="wrap section">
-  {% set items = reading | readingAll(abhedya) %}
+  {% set items = reading.items %}
   {% include "reading-list.njk" %}
 </section>

@@ -1,8 +1,8 @@
 <ul class="post-list reading-list">
   {% for r in items %}
   <li>
-    {% if r.url %}<a class="title" href="{{ r.url }}" rel="noopener" target="_blank">{{ r.title }} <span aria-hidden="true">↗</span></a>{% else %}<span class="title-plain">{{ r.title }}</span>{% endif %}
-    <div class="meta">{% if r.source %}{{ r.source }}{% endif %}{% if r.source and r.added %} · {% endif %}{% if r.added %}{{ r.added | date }}{% endif %}{% if r.theme %} · {{ r.theme }}{% endif %}</div>
+    <a class="title" href="{{ r.url }}" rel="noopener" target="_blank">{{ r.title }} <span aria-hidden="true">↗</span></a>
+    <div class="meta">{% if r.source %}{{ r.source }}{% endif %}{% if r.source and r.added %} · {% endif %}{% if r.added %}{{ r.added | date }}{% endif %}</div>
     {% if r.note %}<p>{{ r.note }}</p>{% endif %}
   </li>
   {% endfor %}
