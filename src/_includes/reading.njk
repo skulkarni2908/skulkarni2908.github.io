@@ -1,0 +1,10 @@
+{% if reading.items.length %}
+<section class="wrap section" id="reading">
+  <div class="section-head">
+    <h2>What I'm reading</h2>
+    {% if reading.items.length > 6 %}<a href="{{ '/reading/' | url }}">All {{ reading.items.length }} →</a>{% endif %}
+  </div>
+  {% set items = reading.items | limit(6) %}
+  {% include "reading-list.njk" %}
+</section>
+{% endif %}

@@ -26,7 +26,7 @@
       <a class="brand" href="{{ '/' | url }}">Sanket Kulkarni</a>
       <nav aria-label="Main">
         <ul>
-          {% set nav = [["About","/about/"],["Stories","/projects/"],["Finance","/finance/"],["Blog","/blog/"],["Contact","/contact/"]] %}
+          {% set nav = [["About","/about/"],["Case studies","/case-studies/"],["Finance","/finance/"],["Fiction & Poetry","/fiction-poetry/"],["Blog","/blog/"],["Contact","/contact/"]] %}
           {% for item in nav %}
           <li><a href="{{ item[1] | url }}"{% if page.url.startsWith(item[1]) %} aria-current="page"{% endif %}>{{ item[0] }}</a></li>
           {% endfor %}

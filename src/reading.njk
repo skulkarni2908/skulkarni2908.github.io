@@ -1,0 +1,15 @@
+---
+layout: layouts/base.njk
+title: Reading
+summary: Articles on business, markets, investing and technology that Sanket Kulkarni is reading.
+permalink: /reading/
+---
+<div class="wrap page-head">
+  <p class="eyebrow">Reading</p>
+  <h1>What I'm reading</h1>
+  <p class="lede">Articles on business, markets, investing and technology that caught my attention — newest first. Some links may need a subscription.</p>
+</div>
+<section class="wrap section">
+  {% set items = reading.items %}
+  {% include "reading-list.njk" %}
+</section>

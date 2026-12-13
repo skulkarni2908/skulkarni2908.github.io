@@ -25,7 +25,7 @@ draft: true
 |---|---|
 | `title` | The headline. Keep the quotes if it contains a colon. |
 | `date` | Publication date, `YYYY-MM-DD`. Newest posts appear first. |
-| `category` | One of the categories in `src/_data/writing.json`: `Business Transformation`, `Finance & Investing`, `AI & Technology`, `Supply Chain`, `Leadership`. A new name creates a new group automatically. |
+| `category` | One of the categories in `src/_data/writing.json`: `Business Transformation`, `Finance & Investing`, `AI & Technology`, `Supply Chain`, `Leadership`, `Fiction & Poetry` (also listed on the Fiction & Poetry page). A new name creates a new group automatically. |
 | `summary` | Optional, but recommended. |
 | `draft` | `true` = visible only on your computer while previewing. Delete the line (or set `false`) to publish. |
 

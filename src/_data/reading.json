@@ -1,0 +1,101 @@
+{
+  "_help": "Run `npm run reading` to pull new links from your Snippets folder, or add items by hand: title and url are required; source, added (YYYY-MM-DD) and note are optional. Newest first.",
+  "items": [
+    {
+      "title": "AI’s ‘Three Mile Island’ Is Coming in 2027",
+      "url": "https://www.magzter.com/stories/31552/2617122/kend7n3B7pyn7pwNYDsys",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-13"
+    },
+    {
+      "title": "Who Read What in 2026",
+      "url": "https://www.magzter.com/stories/31552/2617122/y4T6Ucjp3HrrsjAtAmsys",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-13"
+    },
+    {
+      "title": "How Lego Trounced the Rest of the Toy Industry",
+      "url": "https://www.magzter.com/stories/31552/2617122/8L-vzFeQl1797061113620",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-13"
+    },
+    {
+      "title": "Tile hub Morbi's pains give Cera, Kajaria an edge",
+      "url": "https://www.magzter.com/stories/17006/2616913/MKnyWsRTXlEumygrcvsys",
+      "source": "Magzter",
+      "added": "2026-12-12"
+    },
+    {
+      "title": "Norges, IFC, MFs weigh anchor stakes in Svatantra Microfin IPO",
+      "url": "https://www.magzter.com/stories/17006/2616913/SUpJwwxtYhbWOzoFqqsys",
+      "source": "Magzter",
+      "added": "2026-12-12"
+    },
+    {
+      "title": "A rare recast after an ordeal",
+      "url": "https://www.magzter.com/stories/18959/2616381/jXl2jdPnuwDHeZxuc1sys",
+      "source": "Magzter",
+      "added": "2026-12-12"
+    },
+    {
+      "title": "China Squeezes World’s Factories",
+      "url": "https://www.magzter.com/stories/31552/2613091/j1JZ5eGiBmqYRN3jPFsys",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-09"
+    },
+    {
+      "title": "Markets Open for Night Trading",
+      "url": "https://www.magzter.com/stories/31552/2612009/tablyDokk1796631698059",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-07"
+    },
+    {
+      "title": "The Oracle Knew How to Pivot",
+      "url": "https://www.magzter.com/stories/31552/2612009/DtaKxZ6GhAyuqQ544Psys",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-07"
+    },
+    {
+      "title": "Tenneco, Gabriel step up fight for bigger share",
+      "url": "https://www.magzter.com/stories/17006/2611831/UvsHQEm46WFZgWywLLsys",
+      "source": "Magzter",
+      "added": "2026-12-07"
+    },
+    {
+      "title": "Investor Discontent Over BofA’s Moynihan Is Growing",
+      "url": "https://www.magzter.com/stories/31552/2610305/EF8RjnqVtsYmx4OPd7sys",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-05"
+    },
+    {
+      "title": "Over the years, the investing legend was even more curious and eager to learn in person",
+      "url": "https://www.magzter.com/stories/31552/2610305/5byHh-PzQ1796457596160",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-05"
+    },
+    {
+      "title": "These Bets Made Him ‘The Oracle of Omaha’",
+      "url": "https://www.magzter.com/stories/31552/2607221/bUfLq1yVhQ36EyNV6Zsys",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-03"
+    },
+    {
+      "title": "Deliberate Ways Remain Relevant in an Era of Risk",
+      "url": "https://www.magzter.com/stories/31552/2607221/YRZdfcDSgDygXnry85sys",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-03"
+    },
+    {
+      "title": "Investing Titan Buffett Dies at 96",
+      "url": "https://www.magzter.com/stories/31552/2607221/RgGBivszLQFij2Lqkxsys",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-03"
+    },
+    {
+      "title": "Companies With Wide ‘Moats’ Are the Holy Grail of Investing",
+      "url": "https://www.magzter.com/stories/31552/2606198/KTI5uFh555ZqCVhnn4sys",
+      "source": "The Wall Street Journal",
+      "added": "2026-12-02"
+    }
+  ]
+}

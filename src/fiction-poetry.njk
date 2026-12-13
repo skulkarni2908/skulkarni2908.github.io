@@ -1,0 +1,51 @@
+---
+layout: layouts/base.njk
+title: Fiction & Poetry
+summary: Poems, haiku and short fiction by Sanket Kulkarni.
+permalink: /fiction-poetry/
+---
+<div class="wrap page-head">
+  <p class="eyebrow">Fiction & Poetry</p>
+  <h1>The other side of the desk</h1>
+  <p class="lede">Not everything I write is about business. This is where I keep poems, haiku and short fiction — small moments, noticed and written down.</p>
+</div>
+
+{% set creative = books | selectattr("kind") %}
+{% if creative.length %}
+<section class="wrap section">
+  <h2>Books</h2>
+  <div class="books">
+    {% for b in creative %}
+    <article class="book">
+      <div class="book-cover" aria-hidden="true"><span>{{ b.title }}</span><small>{{ b.kind }}</small></div>
+      <div>
+        <h3>{{ b.title }}</h3>
+        <p class="muted">{% if b.subtitle %}{{ b.subtitle }} · {% endif %}{{ b.publisher }}{% if b.year %}, {{ b.year }}{% endif %}</p>
+        {% if b.summary %}<p>{{ b.summary }}</p>{% endif %}
+        <p>{% for l in b.links %}<a href="{{ l.url }}" rel="noopener" target="_blank">{{ l.label }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% set pieces = collections.posts | writingByCategory(writing) | category("Fiction & Poetry") %}
+<section class="wrap section">
+  <h2>Poems & short pieces</h2>
+  {% if pieces %}
+  <ul class="post-list">
+    {% for item in pieces.items %}
+    <li>
+      {% if item.internal %}<a class="title" href="{{ item.url | url }}">{{ item.title }}</a>{% if item.draft %}<span class="badge">Draft</span>{% endif %}
+      {% elif item.url %}<a class="title" href="{{ item.url }}" rel="noopener" target="_blank">{{ item.title }} <span aria-hidden="true">↗</span></a>
+      {% else %}<span class="title-plain">{{ item.title }}</span>{% endif %}
+      <div class="meta">{% if item.date %}{{ item.date | readableDate }}{% endif %}</div>
+      {% if item.summary %}<p>{{ item.summary }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">New poems and short fiction are on the way.</p>
+  {% endif %}
+</section>

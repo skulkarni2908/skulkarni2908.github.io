@@ -64,6 +64,13 @@ permalink: /about/
       <h3>Languages</h3>
       <ul><li>English · Hindi · Japanese</li></ul>
     </div>
+    {% if reading.items.length %}
+    <div class="side-block">
+      <h3>Currently reading</h3>
+      <ul>{% for r in reading.items | limit(3) %}<li><a href="{{ r.url }}" rel="noopener" target="_blank">{{ r.title }}</a></li>{% endfor %}</ul>
+      <p><a href="{{ '/reading/' | url }}">Full reading list →</a></p>
+    </div>
+    {% endif %}
     <div class="side-block">
       <h3>Away from work</h3>
       <ul><li>Runner — Guinness World Record holder (Satara Hill Half Marathon) and Satara Hill Ultra Half Marathon finisher</li></ul>

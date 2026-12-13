@@ -19,6 +19,7 @@ export default function (eleventyConfig) {
   // ---- Filters ----
   const fmt = (d, opts) => new Intl.DateTimeFormat("en-GB", { timeZone: "UTC", ...opts }).format(d);
   eleventyConfig.addFilter("readableDate", (d) => fmt(d, { day: "numeric", month: "long", year: "numeric" }));
+  eleventyConfig.addFilter("date", (s) => fmt(new Date(s), { day: "numeric", month: "short", year: "numeric" }));
   eleventyConfig.addFilter("isoDate", (d) => d.toISOString().slice(0, 10));
   eleventyConfig.addFilter("readingTime", (content = "") => {
     const words = String(content).replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;

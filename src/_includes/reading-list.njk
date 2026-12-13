@@ -1,0 +1,9 @@
+<ul class="post-list reading-list">
+  {% for r in items %}
+  <li>
+    <a class="title" href="{{ r.url }}" rel="noopener" target="_blank">{{ r.title }} <span aria-hidden="true">↗</span></a>
+    <div class="meta">{% if r.source %}{{ r.source }}{% endif %}{% if r.source and r.added %} · {% endif %}{% if r.added %}{{ r.added | date }}{% endif %}</div>
+    {% if r.note %}<p>{{ r.note }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>

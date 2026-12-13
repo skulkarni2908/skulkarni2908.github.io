@@ -233,3 +233,4 @@ a:hover { text-decoration-thickness: 2px; }
 .copy-row code { background: var(--accent-soft); padding: 4px 10px; border-radius: 8px; font-size: .95rem; word-break: break-all; color: var(--ink); }
 
 .notfound { padding: 96px 0; text-align: center; }
+
