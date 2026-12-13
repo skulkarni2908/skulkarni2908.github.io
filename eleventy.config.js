@@ -67,6 +67,16 @@ export default function (eleventyConfig) {
   });
   eleventyConfig.addFilter("category", (groups = [], name) => groups.find((g) => g.name === name));
 
+  // Reading list: Abhedya Capital's list (src/_data/abhedya.json, from `npm run abhedya`)
+  // plus any extra links in src/_data/reading.json. Duplicates removed, newest first.
+  eleventyConfig.addFilter("readingAll", (reading = {}, abhedya = {}) => {
+    const seen = new Set();
+    const key = (r) => (r.url || r.title || "").toLowerCase();
+    return [...(reading.items || []), ...(abhedya.reading || [])]
+      .filter((r) => r.title && !seen.has(key(r)) && seen.add(key(r)))
+      .sort((a, b) => (b.added || "").localeCompare(a.added || ""));
+  });
+
   eleventyConfig.addShortcode("year", () => String(new Date().getFullYear()));
 }
 
